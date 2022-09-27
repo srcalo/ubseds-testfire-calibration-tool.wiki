@@ -5,7 +5,6 @@ Pull requests aim to communicate your feature branch changes, and ask other team
 3. Press the green "New pull request" button
 4. Ensure that you are merging into the right branch. Normally this should look like `main <- feature_branch`
 5. Give a descriptive name to the PR
-7. Describe the changes made, and a brief test plan.
-    - Test plans may look like "Log in as a Parent, visit the settings page, and toggle the edit button in the top right corner" for a feature that works on toggling the edit button.
-8. Place 1 or 2 reviewers on the branch. Ping on slack to ensure they can review.
-9. Once a PR has been reviewed, fix and changes and ask for a rereview. If the PR was approved, press the big green button to merge.
+7. Describe the changes made
+8. Place a reviewer on the branch. Ping on discord to ensure they can review.
+9. Once a PR has been reviewed, fix any changes and ask for a re-review. If the PR was approved, press the big green button to merge.
